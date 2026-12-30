@@ -5,7 +5,7 @@ official build, so it is prepared on first use from its pinned upstream release
 (see debugger_provision.py) instead of being redistributed in the portable ZIP."""
 OBSERVER_FAMILIES = ['MesenCE 2.2.1 + physical-ppu-access-v2']
 OBSERVER_FILES = {'mesence-2.2.1/backend.json': {'size': 551,
-                                'sha256': '64ef0ba00af40504f9581b667a210bde12363cb03812ad58da5bd173ca0d170d'},
+                                'sha256': 'bf65974e7e9eb1b5e8aa13a13d22af25518334ca32f3a955e7d9a26713367119'},
  'mesence-2.2.1/COPYING': {'size': 35147,
                            'sha256': '8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903'},
  'mesence-2.2.1/corresponding-source.zip': {'size': 4432763,
@@ -17,7 +17,7 @@ OBSERVER_FILES = {'mesence-2.2.1/backend.json': {'size': 551,
  'mesence-2.2.1/Mesen.exe': {'size': 70753792,
                              'sha256': '8ef403d6b9af32075416193914d7993ce8480b347fe1f20a0cfd9815374933e7'},
  'mesence-2.2.1/MesenCore.dll': {'size': 7239680,
-                                 'sha256': '62e4c8a1b152e8d94adeb54335e1b0966c38c1f26db2ae4007b1a5e558077445'},
+                                 'sha256': '2bd89176ac29a1cd5bbea692cc6cd984b6e5138c132adb2ebadf0b7ee4003c22'},
  'mesence-2.2.1/MesenNesDB.txt': {'size': 559276,
                                   'sha256': '200e19903f1b2eeda1f59a7f3bcdacf388d0f8d228f6f842373477ddc2f5a3e1'},
  'mesence-2.2.1/README.txt': {'size': 1488,
